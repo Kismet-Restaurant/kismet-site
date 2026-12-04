@@ -1,7 +1,7 @@
 {
-  "wineListPdf": "/pdf/kismet-wine-list-november-2026.pdf",
-  "barIntro": "Five house cocktails, thirteen wines by the glass and more than sixty bottles. The list leans on Oregon Pinot Noir and Napa Cabernet, including the 2017, 2018 and 2019 St. Supéry Élu.",
-  "bottleIntro": "Strongest in Oregon Pinot Noir and Napa Cabernet, including the 2017, 2018 and 2019 St. Supéry Élu.",
+  "wineListPdf": "/pdf/kismet-wine-list-december-2026.pdf",
+  "barIntro": "Five house cocktails, thirteen wines by the glass and more than sixty bottles. The list leans on Oregon Pinot Noir and Napa Cabernet, including the 2018 and 2019 St. Supéry Élu.",
+  "bottleIntro": "Strongest in Oregon Pinot Noir and Napa Cabernet, including the 2018 and 2019 St. Supéry Élu.",
   "corkage": "Bringing a special bottle? It’s welcome for a modest corkage fee.",
   "cocktails": [
     {
@@ -66,8 +66,8 @@
       "type": "Pinot Gris",
       "wines": [
         {
-          "name": "Christopher Michael, Oregon 2023",
-          "price": "10"
+          "name": "Westmount, Willamette Valley 2023",
+          "price": "17"
         }
       ]
     },
@@ -97,12 +97,12 @@
       "type": "Pinot Noir",
       "wines": [
         {
-          "name": "Roco, Gravel Road 2022",
+          "name": "Willamette Valley Vineyards, Founder’s Reserve 2023",
           "price": "18"
         },
         {
-          "name": "Failla, Willamette Valley 2023",
-          "price": "18"
+          "name": "Erath, Reserve, Willamette Valley 2024",
+          "price": "27"
         }
       ]
     },
@@ -197,10 +197,6 @@
           "price": "28"
         },
         {
-          "name": "Scheid, Monterey 2025",
-          "price": "30"
-        },
-        {
           "name": "Rutherford Ranch, Napa Valley 2022",
           "price": "33"
         },
@@ -236,6 +232,10 @@
         {
           "name": "Christopher Michael, Oregon 2023",
           "price": "22"
+        },
+        {
+          "name": "Westmount, Willamette Valley 2023",
+          "price": "42"
         },
         {
           "name": "Browne, Bitner Estate, Columbia Valley 2022",
@@ -318,12 +318,24 @@
           "price": "40"
         },
         {
+          "name": "Willamette Valley Vineyards, Founder’s Reserve 2023",
+          "price": "42"
+        },
+        {
           "name": "Failla, Willamette Valley 2023",
           "price": "45"
         },
         {
           "name": "King Estate, Artisan Series, Willamette Valley 2023",
           "price": "45"
+        },
+        {
+          "name": "Willamette Valley Vineyards Whole Cluster 2024",
+          "price": "55"
+        },
+        {
+          "name": "Erath, Reserve, Willamette Valley 2024",
+          "price": "68"
         },
         {
           "name": "Twomey, Russian River 2022",
@@ -379,27 +391,19 @@
           "price": "58"
         },
         {
-          "name": "St. Supéry, Dollarhide 2019",
-          "price": "67"
+          "name": "Cline, Rock Carved, Alexander Valley 2022",
+          "price": "65"
         },
         {
           "name": "St. Supéry, “Élu” 2019",
           "price": "83"
         },
         {
-          "name": "St. Supéry, “Élu” 2017",
-          "price": "99"
+          "name": "Chateau Ste. Michelle, Ethos Reserve, Columbia Valley 2019",
+          "price": "98"
         },
         {
           "name": "St. Supéry, “Élu” 2018",
-          "price": "99"
-        },
-        {
-          "name": "St. Supéry, Dollarhide Elevation 2018",
-          "price": "99"
-        },
-        {
-          "name": "St. Supéry, Dollarhide Elevation 2019",
           "price": "99"
         },
         {
@@ -411,12 +415,20 @@
           "price": "121"
         },
         {
+          "name": "Klipsun, Red Mountain, West Richland, WA 2022",
+          "price": "132"
+        },
+        {
           "name": "Sequoia Grove, Napa Valley 2022",
           "price": "137"
         },
         {
           "name": "ZD, Napa Valley 2021",
           "price": "174"
+        },
+        {
+          "name": "Stag’s Leap, Artemis, Napa Valley 2023",
+          "price": "177"
         }
       ]
     },
@@ -531,12 +543,16 @@
       "price": "18"
     },
     {
-      "name": "Miles 15-year Medium Rich Madeira",
-      "price": "15"
-    },
-    {
       "name": "Miles Rainwater Madeira",
       "price": "10"
+    },
+    {
+      "name": "Broadbent Madeira 10-year Malmsey",
+      "price": "19"
+    },
+    {
+      "name": "Blandy’s Madeira 5-year Malmsey",
+      "price": "15"
     },
     {
       "name": "Fonseca “Siroco” White Port",
