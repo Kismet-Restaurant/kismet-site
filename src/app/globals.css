@@ -1135,7 +1135,7 @@ select.input {
   align-items: baseline;
   gap: 0.32em;
 }
-/* phones and tablets: "$85 per guest · beverages extra" on one small line */
+/* phones and tablets: "$89 per guest · beverages extra" on one small line */
 .teaser__amount {
   font-family: var(--sans);
   font-size: 13px;
